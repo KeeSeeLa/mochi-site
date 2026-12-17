@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>竹里手作麻糬｜一頁式食品品牌官網作品集示範</title>
+<meta name="description" content="此為一頁式食品品牌官網作品集示範（虛構品牌「竹里手作麻糬」），展示響應式版面、口味介紹、禮盒選購與純前端 LINE 預訂試算功能，非真實營業店家。">
+<meta name="theme-color" content="#f2c4c9">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="竹里手作麻糬｜食品伴手禮品牌官網（網站設計作品集示範）">
+<meta property="og:description" content="虛構手作麻糬品牌一頁式官網示範：支援手機與電腦瀏覽，內含 6 款口味、3 款禮盒與即時 LINE 預訂試算器，僅供網站設計作品集展示。">
+<!-- 換網址時同步修改：og:url、canonical、og:image、404.html 的 /mochi-site/ 路徑 -->
+<link rel="canonical" href="https://keeseela.github.io/mochi-site/">
+<meta property="og:url" content="https://keeseela.github.io/mochi-site/">
+<meta property="og:image" content="https://keeseela.github.io/mochi-site/assets/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="竹里手作麻糬作品集示範頁主視覺：木桌上以竹葉與陶盤盛裝原味花生、艾草紅豆與草莓大福手作麻糬。">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要內容</a>
+
+<div class="demo-bar" role="note">本網站為網站設計作品集示範，品牌「竹里手作麻糬」、商品價格與聯絡資料皆為虛構，僅供介面與互動展示。</div>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#main" aria-label="竹里手作麻糬 回到頁首">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#b5462f"/><path d="M14 40c0-13 8-20 18-20s18 7 18 20c-6 3-30 3-36 0z" fill="#fff"/><ellipse cx="26" cy="30" rx="6" ry="3" fill="#f2c4c9"/><path d="M15 20c8-9 26-9 34 0" stroke="#9bc27f" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      竹里手作麻糬
+    </a>
+    <button id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="開啟選單">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M4 8h20M4 14h20M4 20h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+    </button>
+    <nav id="site-nav" aria-label="主選單">
+      <ul>
+        <li><a href="#craft">食材與製程</a></li>
+        <li><a href="#products">招牌口味</a></li>
+        <li><a href="#gifts">年節禮盒</a></li>
+        <li><a href="#notice">購物須知</a></li>
+        <li><a href="#faq">常見問題</a></li>
+        <li><a href="#contact">聯絡資訊</a></li>
+        <li><a class="btn small" href="#order-builder">試算與預訂</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== 主視覺 ===== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="tag">每日限量・取貨當天清晨現做</span>
+        <h1 id="hero-title">軟、Q、不黏牙<br>清晨現做的手作麻糬</h1>
+        <p class="lead">選用台灣在地圓糯米與自家慢火熬煮的內餡，於取貨當天清晨現蒸、手工包製。不添加防腐劑，只做當日新鮮享用的份量。</p>
+        <div class="cta">
+          <a class="btn" href="#order-builder">開始試算與預訂</a>
+          <a class="btn ghost" href="#products">瀏覽招牌口味</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="assets/images/hero.webp" width="1600" height="900" fetchpriority="high"
+             alt="自然晨光灑落木桌，竹葉與素色陶盤上擺放著原味花生、艾草紅豆與草莓大福等手工現做麻糬。">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 食材與堅持 ===== -->
+  <section class="section alt" id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="craft-title">從選米開始，把關每一口<span class="nowrap">軟 Q</span></h2>
+        <p>竹里是一間小規模家庭手作工作坊。沒有繁複配方，只在意糯米夠不夠香、內餡會不會過甜，以及交到你手上時的口感。</p>
+      </div>
+      <div class="points">
+        <article class="point">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#f2c4c9"/><ellipse cx="24" cy="30" rx="12" ry="6" fill="#fff"/><g fill="#c9a36b"><circle cx="18" cy="18" r="2.5"/><circle cx="25" cy="14" r="2.5"/><circle cx="31" cy="20" r="2.5"/></g></svg>
+          <h3>台灣在地圓糯米</h3>
+          <p>選用台灣產圓糯米，依季節氣溫調整浸泡時間，蒸出的米團香氣溫潤、放涼後仍保有柔和彈性。</p>
+        </article>
+        <article class="point">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#e3ecdb"/><path d="M12 30h24l-3 8H15z" fill="#3a1f1a"/><path d="M15 30c0-9 18-9 18 0" fill="#8a3b2c"/><path d="M20 16q3-5 0-9M28 16q3-5 0-9" stroke="#3a1f1a" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+          <h3>自家慢火熬煮內餡</h3>
+          <p>萬丹紅豆、焙炒黑芝麻、大甲芋頭與柴燒桂圓皆於工作坊小鍋慢熬，刻意調低甜度，吃得到食材原本的香氣與顆粒。</p>
+        </article>
+        <article class="point">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#f2c4c9"/><path d="M13 35q10-20 22-20" stroke="#5b7f45" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="27" cy="19" rx="8" ry="3.5" fill="#86b36c" transform="rotate(-35 27 19)"/></svg>
+          <h3>不添加防腐劑與人工色素</h3>
+          <p>外皮的自然色澤來自新鮮艾草與黑糖，堅持不加防腐劑，僅依預訂份量於取貨當天清晨現做。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 製作流程 ===== -->
+  <section class="section" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="steps-title">取貨當天清晨現做，三道工序不馬虎</h2>
+        <p>每一盒麻糬都依照你的取貨日期排程製作，從洗米備料到包製裝盒，把最新鮮的軟 Q 留到交付那一刻。</p>
+      </div>
+      <ol class="steps">
+        <li><h3>浸泡圓糯米與慢熬備料</h3><p>依當日預訂量清洗圓糯米並足時浸泡，同步小鍋慢熬紅豆、芋泥與桂圓內餡，靜置降溫鎖住原味。</p></li>
+        <li><h3>清晨現蒸、反覆搗揉</h3><p>取貨當天清晨起鍋蒸熟糯米，趁溫熱細緻搗揉出光澤與延展性，讓麻糬外皮軟嫩又不黏牙。</p></li>
+        <li><h3>手工現包、當日裝盒交付</h3><p>逐顆包入飽滿內餡，分裝進透氣紙盒或送禮禮盒，於當日提供工作坊自取或冷藏宅配寄出。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 招牌口味 ===== -->
+  <section class="section alt" id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="products-title">招牌口味</h2>
+        <p>每顆約 45 公克，單口味一盒 6 顆（日常牛皮簡裝盒）。點選「＋／－」選擇盒數，下方試算器會即時更新金額。</p>
+      </div>
+      <div class="cards">
+
+        <article class="product" data-id="peanut" data-name="原味花生" data-price="240">
+          <div class="card-img"><img src="assets/images/product-peanut.webp" width="800" height="600" loading="lazy" alt="裹滿金黃細緻焙香花生粉與糖粒的原味花生手作麻糬，擺放在鋪著新鮮竹葉的陶盤與木桌上。"></div>
+          <div class="card-body">
+            <h3>原味花生</h3>
+            <p class="desc">外層裹上現磨焙香花生粉與細糖，經典軟 Q 不黏牙。</p>
+            <ul class="meta"><li class="veg">全素</li><li>過敏原：花生</li><li>常溫陰涼處 2 天，勿冷藏</li></ul>
+            <div class="buy-row">
+              <p class="price">NT$ 240<small>／盒 6 顆</small></p>
+              <div class="stepper">
+                <button type="button" data-action="dec" aria-label="減少原味花生盒數">−</button>
+                <label class="visually-hidden" for="qty-peanut">原味花生盒數</label>
+                <input class="qty" id="qty-peanut" type="number" min="0" max="20" step="1" value="0" inputmode="numeric">
+                <button type="button" data-action="inc" aria-label="增加原味花生盒數">＋</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-id="mugwort-redbean" data-name="艾草紅豆" data-price="260">
+          <div class="card-img"><img src="assets/images/product-mugwort-redbean.webp" width="800" height="600" loading="lazy" alt="淡雅艾草綠外皮的手作麻糬，其中一顆切開露出飽滿紅豆粒餡，置於竹葉與溫潤陶盤上。"></div>
+          <div class="card-body">
+            <h3>艾草紅豆</h3>
+            <p class="desc">新鮮艾草揉進糯米皮，包入慢火熬煮的微甜萬丹紅豆粒餡。</p>
+            <ul class="meta"><li class="veg">全素</li><li>過敏原：無（同產線處理花生、芝麻、乳製品）</li><li>常溫陰涼處 2 天，勿冷藏</li></ul>
+            <div class="buy-row">
+              <p class="price">NT$ 260<small>／盒 6 顆</small></p>
+              <div class="stepper">
+                <button type="button" data-action="dec" aria-label="減少艾草紅豆盒數">−</button>
+                <label class="visually-hidden" for="qty-mugwort-redbean">艾草紅豆盒數</label>
+                <input class="qty" id="qty-mugwort-redbean" type="number" min="0" max="20" step="1" value="0" inputmode="numeric">
+                <button type="button" data-action="inc" aria-label="增加艾草紅豆盒數">＋</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-id="black-sesame" data-name="黑芝麻流心" data-price="280">
+          <div class="card-img"><img src="assets/images/product-black-sesame.webp" width="800" height="600" loading="lazy" alt="雪白柔軟的手作麻糬切開後流出濃郁烏亮的黑芝麻醬，旁襯竹葉與炒香黑芝麻。"></div>
+          <div class="card-body">
+            <h3>黑芝麻流心</h3>
+            <p class="desc">深焙黑芝麻慢磨成濃郁流心醬，入口滿是溫潤堅果香氣。</p>
+            <ul class="meta"><li class="veg">蛋奶素</li><li>過敏原：芝麻、乳製品</li><li>常溫陰涼處 2 天，勿冷藏</li></ul>
+            <div class="buy-row">
+              <p class="price">NT$ 280<small>／盒 6 顆</small></p>
+              <div class="stepper">
+                <button type="button" data-action="dec" aria-label="減少黑芝麻流心盒數">−</button>
+                <label class="visually-hidden" for="qty-black-sesame">黑芝麻流心盒數</label>
+                <input class="qty" id="qty-black-sesame" type="number" min="0" max="20" step="1" value="0" inputmode="numeric">
+                <button type="button" data-action="inc" aria-label="增加黑芝麻流心盒數">＋</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-id="strawberry" data-name="草莓大福" data-price="360">
+          <div class="card-img"><img src="assets/images/product-strawberry.webp" width="800" height="600" loading="lazy" alt="淡粉色薄皮草莓大福對半切開，露出整顆鮮紅草莓與細緻白豆沙內餡，置於陶盤與竹葉上。"></div>
+          <div class="card-body">
+            <h3>草莓大福</h3>
+            <p class="desc">冬季限定，整顆新鮮大湖草莓裹上細緻白豆沙與薄嫩外皮。</p>
+            <ul class="meta"><li class="veg">蛋奶素</li><li>過敏原：乳製品</li><li class="cold">冬季限定・須冷藏，取貨／到貨當天食用</li></ul>
+            <div class="buy-row">
+              <p class="price">NT$ 360<small>／盒 6 顆</small></p>
+              <div class="stepper">
+                <button type="button" data-action="dec" aria-label="減少草莓大福盒數">−</button>
+                <label class="visually-hidden" for="qty-strawberry">草莓大福盒數</label>
+                <input class="qty" id="qty-strawberry" type="number" min="0" max="20" step="1" value="0" inputmode="numeric">
+                <button type="button" data-action="inc" aria-label="增加草莓大福盒數">＋</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-id="taro" data-name="大甲芋泥" data-price="280">
+          <div class="card-img"><img src="assets/images/product-taro.webp" width="800" height="600" loading="lazy" alt="淡紫色手作芋泥麻糬切開展示綿密且帶有芋頭顆粒的內餡，擺放在木桌與竹葉旁。"></div>
+          <div class="card-body">
+            <h3>大甲芋泥</h3>
+            <p class="desc">大甲芋頭蒸熟手工壓泥，拌入少許鮮奶，保留細緻芋頭顆粒。</p>
+            <ul class="meta"><li class="veg">蛋奶素</li><li>過敏原：乳製品</li><li>常溫陰涼處 2 天，勿冷藏</li></ul>
+            <div class="buy-row">
+              <p class="price">NT$ 280<small>／盒 6 顆</small></p>
+              <div class="stepper">
+                <button type="button" data-action="dec" aria-label="減少大甲芋泥盒數">−</button>
+                <label class="visually-hidden" for="qty-taro">大甲芋泥盒數</label>
+                <input class="qty" id="qty-taro" type="number" min="0" max="20" step="1" value="0" inputmode="numeric">
+                <button type="button" data-action="inc" aria-label="增加大甲芋泥盒數">＋</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-id="brown-sugar-longan" data-name="黑糖桂圓" data-price="280">
+          <div class="card-img"><img src="assets/images/product-brown-sugar-longan.webp" width="800" height="600" loading="lazy" alt="琥珀色黑糖麻糬切開露出深色桂圓內餡，擺放在質樸陶盤、竹葉與暖色木桌上。"></div>
+          <div class="card-body">
+            <h3>黑糖桂圓</h3>
+            <p class="desc">柴燒黑糖麻糬皮包入慢熬桂圓餡，尾韻帶著溫潤焦香。</p>
+            <ul class="meta"><li class="veg">全素</li><li>過敏原：無（同產線處理花生、芝麻、乳製品）</li><li>常溫陰涼處 2 天，勿冷藏</li></ul>
+            <div class="buy-row">
+              <p class="price">NT$ 280<small>／盒 6 顆</small></p>
+              <div class="stepper">
+                <button type="button" data-action="dec" aria-label="減少黑糖桂圓盒數">−</button>
+                <label class="visually-hidden" for="qty-brown-sugar-longan">黑糖桂圓盒數</label>
+                <input class="qty" id="qty-brown-sugar-longan" type="number" min="0" max="20" step="1" value="0" inputmode="numeric">
+                <button type="button" data-action="inc" aria-label="增加黑糖桂圓盒數">＋</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="hint" style="margin-top:20px;color:var(--ink-soft);font-size:.9rem">※ 商品與價格皆為作品集示範內容。本工作坊同產線處理花生、芝麻與乳製品，對上述食材嚴重過敏者請留意。</p>
+    </div>
+  </section>
+
+  <!-- ===== 年節禮盒 ===== -->
+  <section class="section" id="gifts" aria-labelledby="gifts-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="gifts-title">年節與送禮禮盒</h2>
+        <p>拜訪親友、年節致贈或彌月分享皆合適。三款禮盒皆精選 5 款常態口味混搭（不含須當日冷藏的草莓大福，可常溫保存 2 天），因含分裝與客製小卡／貼紙作業，請於取貨日 7 天前預訂。</p>
+      </div>
+      <div class="cards">
+
+        <article class="gift" data-id="gift-6" data-name="竹里六入伴手禮盒" data-price="320">
+          <div class="card-img"><img src="assets/images/gift-6.webp" width="800" height="600" loading="lazy" alt="敞開的簡約牛皮紙六入禮盒內整齊擺放 5 款常態口味共 6 顆麻糬，旁附素面提袋與空白小卡。"></div>
+          <div class="card-body">
+            <span class="badge soft">輕巧伴手</span>
+            <h3>竹里六入伴手禮盒</h3>
+            <ul class="gift-contents">
+              <li>5 款口味混搭 6 顆（原味花生 2 顆，其餘各 1 顆）</li>
+              <li>單顆獨立防沾紙托分裝</li>
+              <li>硬質牛皮禮盒＋竹葉紋提袋＋空白祝福小卡</li>
+            </ul>
+            <p class="gift-value">一盒嚐遍 5 種口味，附硬質禮盒、提袋與祝福小卡（分裝與包裝費 NT$ 57）。</p>
+            <div class="buy-row">
+              <p class="price">NT$ 320<small>／盒</small></p>
+              <div class="stepper">
+                <button type="button" data-action="dec" aria-label="減少竹里六入伴手禮盒盒數">−</button>
+                <label class="visually-hidden" for="qty-gift-6">竹里六入伴手禮盒盒數</label>
+                <input class="qty" id="qty-gift-6" type="number" min="0" max="20" step="1" value="0" inputmode="numeric">
+                <button type="button" data-action="inc" aria-label="增加竹里六入伴手禮盒盒數">＋</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="gift featured" data-id="gift-12" data-name="年節十二入禮盒" data-price="620">
+          <div class="card-img"><img src="assets/images/gift-12.webp" width="800" height="600" loading="lazy" alt="敞開的暖紅色硬質十二入禮盒內整齊排列 12 顆多口味手作麻糬，搭配素面同色提袋與竹葉點綴。"></div>
+          <div class="card-body">
+            <span class="badge">送禮推薦</span>
+            <h3>年節十二入禮盒</h3>
+            <ul class="gift-contents">
+              <li>5 款口味共 12 顆（原味花生 4 顆，其餘各 2 顆）</li>
+              <li>單顆獨立防沾紙托分裝</li>
+              <li>暖紅節慶禮盒＋提袋＋免費客製署名貼紙</li>
+            </ul>
+            <p class="gift-value">可免費印製公司行號或家族署名貼紙，春節拜年、企業送禮都合適（分裝與包裝費 NT$ 93）。</p>
+            <div class="buy-row">
+              <p class="price">NT$ 620<small>／盒</small></p>
+              <div class="stepper">
+                <button type="button" data-action="dec" aria-label="減少年節十二入禮盒盒數">−</button>
+                <label class="visually-hidden" for="qty-gift-12">年節十二入禮盒盒數</label>
+                <input class="qty" id="qty-gift-12" type="number" min="0" max="20" step="1" value="0" inputmode="numeric">
+                <button type="button" data-action="inc" aria-label="增加年節十二入禮盒盒數">＋</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="gift" data-id="gift-baby" data-name="彌月分享十入禮盒" data-price="520">
+          <div class="card-img"><img src="assets/images/gift-baby.webp" width="800" height="600" loading="lazy" alt="敞開的柔粉色十入彌月禮盒內裝 5 款口味各 2 顆手作麻糬，旁附素面提袋與空白祝福小卡。"></div>
+          <div class="card-body">
+            <span class="badge">彌月專屬</span>
+            <h3>彌月分享十入禮盒</h3>
+            <ul class="gift-contents">
+              <li>5 款口味各 2 顆，共 10 顆</li>
+              <li>單顆獨立防沾紙托分裝</li>
+              <li>柔粉彌月禮盒＋提袋＋客製彌月小卡</li>
+            </ul>
+            <p class="gift-value">彌月小卡可印寶寶姓名與出生日期，訂 3 盒即達免運（分裝與包裝費 NT$ 73）。</p>
+            <div class="buy-row">
+              <p class="price">NT$ 520<small>／盒</small></p>
+              <div class="stepper">
+                <button type="button" data-action="dec" aria-label="減少彌月分享十入禮盒盒數">−</button>
+                <label class="visually-hidden" for="qty-gift-baby">彌月分享十入禮盒盒數</label>
+                <input class="qty" id="qty-gift-baby" type="number" min="0" max="20" step="1" value="0" inputmode="numeric">
+                <button type="button" data-action="inc" aria-label="增加彌月分享十入禮盒盒數">＋</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="hint" style="margin-top:20px;color:var(--ink-soft);font-size:.9rem">※ 禮盒皆含蛋奶素口味，並含有花生、芝麻與乳製品過敏原；如需全素口味搭配，請於下方備註欄說明。</p>
+    </div>
+  </section>
+
+  <!-- ===== 訂購試算器 ===== -->
+  <section class="section alt" id="order-builder" aria-labelledby="order-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="order-title">訂購試算與預訂訊息</h2>
+        <p>先於上方「招牌口味」或「年節禮盒」調整盒數，再填寫取貨資料，系統會即時試算金額並整理成 LINE 預訂訊息格式。</p>
+      </div>
+      <p class="no-js-note demo-note">需要啟用 JavaScript 才能使用訂購試算與訊息產生功能。你仍可正常瀏覽本頁所有商品價格、購物須知與常見問題。</p>
+
+      <div class="builder needs-js">
+        <div class="panel">
+          <h3>已選品項與試算金額</h3>
+          <p class="error" id="err-items" role="alert"></p>
+          <ul id="order-lines">
+            <li class="empty">尚未選擇任何商品，請先到<a href="#products">招牌口味</a>或<a href="#gifts">年節禮盒</a>點選「＋」增加盒數。</li>
+          </ul>
+          <dl class="totals">
+            <dt>商品小計</dt><dd id="order-subtotal">NT$ 0</dd>
+            <dt>運費</dt><dd id="order-shipping">NT$ 0</dd>
+            <dt>試算總計</dt><dd id="order-total" class="grand">NT$ 0</dd>
+          </dl>
+          <p class="free-ship" id="free-ship-hint" hidden></p>
+          <p class="hint" style="margin-top:12px;color:var(--ink-soft);font-size:.875rem">冷藏宅配 NT$ 180（滿 NT$ 1,500 免運）；工作坊自取免運。</p>
+          <p class="visually-hidden" id="cart-status" role="status" aria-atomic="true"></p>
+        </div>
+
+        <div class="panel">
+          <p class="demo-note">本功能為純前端作品集示範，不會傳送或儲存任何資料，亦不會連至真實 LINE 帳號。請勿填寫真實個人資料。</p>
+
+          <div class="field">
+            <label for="pickup-method">取貨方式（必填）</label>
+            <select id="pickup-method" required aria-describedby="hint-pickup-method err-pickup-method">
+              <option value="delivery">冷藏宅配（運費 NT$ 180，滿 NT$ 1,500 免運）</option>
+              <option value="pickup">工作坊自取（免運）</option>
+            </select>
+            <p class="hint" id="hint-pickup-method">選擇宅配時須填寫收件地址；自取於工作坊營業時間內領取（週一公休）。</p>
+            <p class="error" id="err-pickup-method"></p>
+          </div>
+
+          <div class="field">
+            <label id="pickup-date-label" for="pickup-date">希望到貨日（必填）</label>
+            <input id="pickup-date" type="date" required aria-describedby="hint-pickup-date err-pickup-date">
+            <p class="hint" id="hint-pickup-date">一般口味須於 3 天前預訂；含禮盒須於 7 天前預訂（出貨／取貨當天清晨現做）。</p>
+            <p class="error" id="err-pickup-date"></p>
+          </div>
+
+          <div class="field" id="address-field">
+            <label for="cust-address">收件地址（必填）</label>
+            <input id="cust-address" type="text" autocomplete="off" placeholder="示範用，可填「示範地址」" aria-describedby="err-cust-address">
+            <p class="error" id="err-cust-address"></p>
+          </div>
+
+          <div class="two-col">
+            <div class="field">
+              <label for="cust-name">訂購人姓名（必填）</label>
+              <input id="cust-name" type="text" autocomplete="off" placeholder="例如：王小明" required aria-describedby="err-cust-name">
+              <p class="error" id="err-cust-name"></p>
+            </div>
+            <div class="field">
+              <label for="cust-phone">聯絡手機（必填）</label>
+              <input id="cust-phone" type="tel" inputmode="tel" autocomplete="off" placeholder="例如：0912-345-678" required aria-describedby="hint-cust-phone err-cust-phone">
+              <p class="hint" id="hint-cust-phone">09 開頭共 10 碼，可輸入空白或連字號。</p>
+              <p class="error" id="err-cust-phone"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="cust-note">備註（選填）</label>
+            <textarea id="cust-note" placeholder="例如：客製貼紙抬頭、彌月小卡內容、需要統編，或希望收件時段" aria-describedby="hint-cust-note"></textarea>
+            <p class="hint" id="hint-cust-note">若禮盒需要全素口味配置，請於此欄註明。</p>
+          </div>
+
+          <button class="btn" id="build-message" type="button">產生 LINE 預訂訊息</button>
+          <p id="order-status" aria-live="polite"></p>
+
+          <div id="message-panel" hidden>
+            <h3>LINE 預訂訊息預覽</h3>
+            <p class="hint" style="color:var(--ink-soft)">確認品項與金額無誤後，點選下方按鈕複製文字。若修改上方盒數或任何欄位，訊息會自動清除以免複製到舊金額。</p>
+            <label class="visually-hidden" for="line-message">LINE 預訂訊息內容</label>
+            <textarea id="line-message" readonly></textarea>
+            <p style="margin-top:12px"><button class="btn ghost" id="copy-message" type="button">複製預訂訊息</button></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 購物須知 ===== -->
+  <section class="section" id="notice" aria-labelledby="notice-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="notice-title">購物須知</h2>
+        <p>下單前請先確認運費、付款、保存與退換規定，讓每一盒麻糬都能在最佳狀態享用。</p>
+      </div>
+      <div class="info">
+        <article>
+          <h3>配送方式與運費</h3>
+          <ul>
+            <li>冷藏宅配單筆運費 NT$ 180，商品小計滿 NT$ 1,500 免運；台灣本島一般隔日送達，離島請先確認。</li>
+            <li>工作坊自取不限金額皆免運，請於預訂日營業時間內領取。</li>
+          </ul>
+        </article>
+        <article>
+          <h3>付款方式（示範）</h3>
+          <ul>
+            <li>支援銀行轉帳與 LINE Pay，確認品項與檔期後，於取貨日 2 天前完成付款即成立訂單。</li>
+            <li>本網站不提供線上金流，也不會要求輸入任何帳號、密碼或信用卡資料。</li>
+          </ul>
+        </article>
+        <article>
+          <h3>保存與回軟</h3>
+          <ul>
+            <li>五款常態口味常溫陰涼處保存 2 天，請勿冷藏；偏硬時室溫回溫約 20 分鐘，或電鍋略蒸 1 分鐘、微波 10 秒。</li>
+            <li>草莓大福須冷藏保存並於當天食用完畢，請勿加熱。</li>
+          </ul>
+        </article>
+        <article>
+          <h3>取消與退換</h3>
+          <ul>
+            <li>改期或取消請於取貨日 2 天前通知，禮盒訂單請於 5 天前通知；逾期因已備料，恕無法臨時取消。</li>
+            <li>手作麻糬屬易腐食品，不適用 7 天鑑賞期；品項錯誤、包裝嚴重毀損或品質異常，請於到貨當日拍照聯繫，將協助補寄或退款。</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 常見問題 ===== -->
+  <section class="section alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常見問題</h2>
+        <p>整理預訂前最常被問到的 6 件事。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>麻糬是什麼時候做的？可以保存幾天？</summary>
+          <p>所有品項皆為取貨當天清晨現做，不添加防腐劑。5 款常態口味建議置於常溫陰涼處 2 天內吃完；草莓大福含新鮮草莓，須冷藏保存並於當天食用完畢。</p>
+        </details>
+        <details>
+          <summary>冷藏宅配收到後，外皮會不會變硬？</summary>
+          <p>低溫配送時糯米會暫時偏硬，屬於自然現象。一般口味於室溫回溫約 20 至 30 分鐘，或用電鍋外鍋加少量水蒸約 1 分鐘、微波 10 秒，即可恢復軟 Q；草莓大福建議從冷藏取出直接享用。</p>
+        </details>
+        <details>
+          <summary>素食者可以吃嗎？有哪些過敏原？</summary>
+          <p>原味花生、艾草紅豆與黑糖桂圓為全素；黑芝麻流心、草莓大福與大甲芋泥為蛋奶素（內餡含少量乳製品）。產品含花生、芝麻與乳製品，且全品項於同一產線製作，嚴重過敏者請留意。</p>
+        </details>
+        <details>
+          <summary>最晚要多久前預訂？可以當天直接到現場買嗎？</summary>
+          <p>單口味盒裝請於取貨日 3 天前預訂；禮盒因含分裝與貼紙／小卡準備，請於 7 天前預訂。工作坊只依預約份量清晨現做，沒有固定現貨，建議提前預訂。</p>
+        </details>
+        <details>
+          <summary>單口味 6 顆裝可以混搭嗎？和禮盒有什麼差別？</summary>
+          <p>單口味 6 顆裝為日常自用簡裝盒，每盒固定單一口味。想一次品嚐多款風味或送禮，建議選擇 6 入、10 入或 12 入禮盒，皆為 5 款常態口味混搭，並附硬質外盒、提袋與小卡。</p>
+        </details>
+        <details>
+          <summary>可以開立收據或統一編號嗎？運費怎麼計算？</summary>
+          <p>需要收據或統一編號，請在試算器「備註」欄填寫抬頭與統編。台灣本島冷藏宅配運費 NT$ 180，商品小計滿 NT$ 1,500 免運；工作坊自取不限金額免運。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 聯絡資訊 ===== -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contact-title">聯絡資訊（示範）</h2>
+        <p>以下聯絡方式皆為網站作品集示範用佔位資訊，非真實營業店家，請勿實際撥打或前往。</p>
+      </div>
+      <dl class="contact-grid">
+        <div><dt>服務電話</dt><dd>03-XXX-XXXX</dd></div>
+        <div><dt>官方 LINE</dt><dd>@demo-mochi</dd></div>
+        <div><dt>工作坊地址</dt><dd>示範地址</dd></div>
+        <div><dt>營業時間</dt><dd>週二至週日 07:30–14:30<br>（週一公休）</dd></div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="logo">竹里手作麻糬</span>
+    <p>本網站為網站設計作品集示範，品牌「竹里手作麻糬」、商品口味、價格、訂購規則與聯絡資訊皆為虛構內容，非真實營業店家。</p>
+    <p>個資與隱私告知：本頁「訂購試算器」所有計算與文字整理皆於你的瀏覽器本機端完成，不會收集、儲存或傳送任何姓名、手機號碼、地址或訂單資料至任何伺服器或第三方帳號。</p>
+    <p>© 2026 竹里手作麻糬（虛構示範品牌）｜網站設計作品集</p>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="手機快速導覽">
+  <a href="#products">看口味</a>
+  <a class="primary" href="#order-builder">試算預訂<span class="count" id="cart-count" hidden></span></a>
+  <a href="#contact">聯絡資訊</a>
+</nav>
+
+</body>
+</html>

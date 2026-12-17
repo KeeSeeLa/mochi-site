@@ -1,0 +1,10 @@
+# 開發用檔案，不上傳到公開網站
+assets/images/src/
+tools/
+tests/
+screenshots/*-full.png
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
